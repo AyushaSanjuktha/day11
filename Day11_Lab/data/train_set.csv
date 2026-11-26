@@ -1,0 +1,641 @@
+ticket_id,text,priority
+T0352,"Refund not processed. Customer refund for order O101099 pending for 10 days, customer escalated Please help.",High
+T0643,Change button colour. Please make the Save button blue to match the brand Please help.,Low
+T0647,Profile photo upload fails. Uploading a PNG profile photo shows an error Customer called twice.,Medium
+T0427,Font too small on FAQ. FAQ answers are hard to read on mobile,Low
+T0750,Login fails for some users. Users on older Android versions cannot log in Seen since morning.,High
+T0359,Report export slow. The monthly sales export takes 5 minutes Urgent!!,Medium
+T0196,Email notifications delayed. Order confirmation emails arrive an hour late,Medium
+T0507,Invoice amounts wrong. GST is calculated twice on invoices for some orders,Medium
+T0330,Invoice amounts wrong. GST is calculated twice on invoices for some orders Raised by support team.,High
+T0116,Profile photo upload fails. Uploading a PNG profile photo shows an error Urgent!!,Medium
+T0299,Font too small on FAQ. FAQ answers are hard to read on mobile Not sure if it's related.,Low
+T0496,Email notifications delayed. Order confirmation emails arrive an hour late Thanks.,High
+T0301,Add dark mode. Request to add a dark mode option in settings Please help.,Medium
+T0167,Footer link outdated. The footer still links to last year's offers page Not sure if it's related.,Low
+T0362,"Typo on About page. The About page says ""Seanergy"" with a spelling mistake in one place Seen since morning.",Low
+T0276,"Refund not processed. Customer refund for order O100944 pending for 10 days, customer escalated Thanks.",High
+T0136,Footer link outdated. The footer still links to last year's offers page Not sure if it's related.,Low
+T0212,Cannot reset password. Several users say the reset email never arrives Thanks.,High
+T0637,Font too small on FAQ. FAQ answers are hard to read on mobile Please help.,Low
+T0748,Slow checkout. Checkout takes over 30 seconds during evening hours Not sure if it's related.,Critical
+T0383,Cannot reset password. Several users say the reset email never arrives Raised by support team.,High
+T0570,Add dark mode. Request to add a dark mode option in settings Customer called twice.,Low
+T0441,Wrong delivery date shown. Order O100834 shows the wrong expected delivery date Urgent!!,Medium
+T0577,Email notifications delayed. Order confirmation emails arrive an hour late Raised by support team.,Medium
+T0055,Cannot reset password. Several users say the reset email never arrives Thanks.,High
+T0081,Footer link outdated. The footer still links to last year's offers page Raised by support team.,Low
+T0621,Slow checkout. Checkout takes over 30 seconds during evening hours Customer called twice.,High
+T0325,Add dark mode. Request to add a dark mode option in settings Seen since morning.,Low
+T0751,"Typo on About page. The About page says ""Seanergy"" with a spelling mistake in one place Please help.",Medium
+T0682,Change button colour. Please make the Save button blue to match the brand Thanks.,Low
+T0138,Invoice amounts wrong. GST is calculated twice on invoices for some orders Thanks.,High
+T0369,Wrong delivery date shown. Order O100705 shows the wrong expected delivery date Not sure if it's related.,Medium
+T0576,Change button colour. Please make the Save button blue to match the brand Please help.,Low
+T0323,Slow checkout. Checkout takes over 30 seconds during evening hours,High
+T0288,Report export slow. The monthly sales export takes 5 minutes Seen since morning.,Medium
+T0040,Cannot reset password. Several users say the reset email never arrives Raised by support team.,High
+T0265,"Orders not syncing to warehouse. No orders have reached the warehouse system since 9 AM, dispatch is blocked Not sure if it's related.",Critical
+T0472,Email notifications delayed. Order confirmation emails arrive an hour late Urgent!!,High
+T0698,"Refund not processed. Customer refund for order O100106 pending for 10 days, customer escalated Thanks.",High
+T0517,Email notifications delayed. Order confirmation emails arrive an hour late,Medium
+T0446,Add dark mode. Request to add a dark mode option in settings Thanks.,Low
+T0135,Wrong delivery date shown. Order O100888 shows the wrong expected delivery date Not sure if it's related.,Medium
+T0438,"Refund not processed. Customer refund for order O100485 pending for 10 days, customer escalated Seen since morning.",High
+T0405,Invoice amounts wrong. GST is calculated twice on invoices for some orders Please help.,High
+T0195,Report export slow. The monthly sales export takes 5 minutes Please help.,Low
+T0670,Font too small on FAQ. FAQ answers are hard to read on mobile Raised by support team.,Low
+T0305,"Payment gateway down. Customers cannot pay at checkout, all payments failing since 9 AM",Critical
+T0329,Profile photo upload fails. Uploading a PNG profile photo shows an error,Medium
+T0631,Font too small on FAQ. FAQ answers are hard to read on mobile Customer called twice.,Low
+T0150,Change button colour. Please make the Save button blue to match the brand Customer called twice.,Low
+T0764,Add dark mode. Request to add a dark mode option in settings Urgent!!,Low
+T0356,Data breach suspected. We see logins from unknown locations on admin accounts Please help.,Critical
+T0018,Change button colour. Please make the Save button blue to match the brand Please help.,Low
+T0605,Email notifications delayed. Order confirmation emails arrive an hour late Urgent!!,Medium
+T0694,Change button colour. Please make the Save button blue to match the brand Urgent!!,Low
+T0183,Invoice amounts wrong. GST is calculated twice on invoices for some orders Not sure if it's related.,High
+T0704,Wrong delivery date shown. Order O100958 shows the wrong expected delivery date,Medium
+T0336,Report export slow. The monthly sales export takes 5 minutes Customer called twice.,Medium
+T0054,Email notifications delayed. Order confirmation emails arrive an hour late Please help.,Medium
+T0413,Login fails for some users. Users on older Android versions cannot log in Please help.,High
+T0200,Email notifications delayed. Order confirmation emails arrive an hour late Raised by support team.,Medium
+T0115,Slow checkout. Checkout takes over 30 seconds during evening hours Raised by support team.,High
+T0216,Cannot reset password. Several users say the reset email never arrives Not sure if it's related.,High
+T0005,Change button colour. Please make the Save button blue to match the brand Customer called twice.,Low
+T0477,Add dark mode. Request to add a dark mode option in settings,Low
+T0310,Add dark mode. Request to add a dark mode option in settings Urgent!!,Low
+T0528,Invoice amounts wrong. GST is calculated twice on invoices for some orders Please help.,High
+T0433,Production site not loading. The main website shows a 500 error for every user Urgent!!,Critical
+T0395,Report export slow. The monthly sales export takes 5 minutes Please help.,Medium
+T0143,Wrong delivery date shown. Order O100965 shows the wrong expected delivery date Please help.,Medium
+T0264,Footer link outdated. The footer still links to last year's offers page Customer called twice.,Low
+T0145,Email notifications delayed. Order confirmation emails arrive an hour late Raised by support team.,Medium
+T0640,Slow checkout. Checkout takes over 30 seconds during evening hours Customer called twice.,High
+T0089,Font too small on FAQ. FAQ answers are hard to read on mobile Thanks.,Low
+T0014,Change button colour. Please make the Save button blue to match the brand Please help.,Low
+T0311,Font too small on FAQ. FAQ answers are hard to read on mobile URGENT please fix today,Low
+T0688,Report export slow. The monthly sales export takes 5 minutes Urgent!!,High
+T0796,Invoice amounts wrong. GST is calculated twice on invoices for some orders Thanks.,High
+T0742,Email notifications delayed. Order confirmation emails arrive an hour late Please help.,Medium
+T0272,App crashes on launch for all users. After the update the mobile app crashes immediately on open Raised by support team.,Critical
+T0205,Email notifications delayed. Order confirmation emails arrive an hour late Please help.,Medium
+T0503,Cannot reset password. Several users say the reset email never arrives Not sure if it's related.,High
+T0415,Footer link outdated. The footer still links to last year's offers page URGENT please fix today,Low
+T0315,Report export slow. The monthly sales export takes 5 minutes Not sure if it's related.,Medium
+T0239,Footer link outdated. The footer still links to last year's offers page Please help.,Low
+T0104,Font too small on FAQ. FAQ answers are hard to read on mobile Seen since morning.,Low
+T0114,"Search results not relevant. Searching for ""mouse"" shows bedsheets first Customer called twice.",Medium
+T0714,Change button colour. Please make the Save button blue to match the brand URGENT please fix today,Low
+T0163,"Typo on About page. The About page says ""Seanergy"" with a spelling mistake in one place Seen since morning.",Low
+T0430,Font too small on FAQ. FAQ answers are hard to read on mobile Raised by support team.,Low
+T0046,Wrong delivery date shown. Order O101194 shows the wrong expected delivery date Customer called twice.,Medium
+T0001,"Search results not relevant. Searching for ""mouse"" shows bedsheets first Urgent!!",Medium
+T0558,Email notifications delayed. Order confirmation emails arrive an hour late Seen since morning.,Low
+T0015,Change button colour. Please make the Save button blue to match the brand,Low
+T0727,Cannot reset password. Several users say the reset email never arrives Urgent!!,High
+T0365,Wrong delivery date shown. Order O100661 shows the wrong expected delivery date Raised by support team.,Medium
+T0229,Profile photo upload fails. Uploading a PNG profile photo shows an error Customer called twice.,Medium
+T0787,"Payment gateway down. Customers cannot pay at checkout, all payments failing since 2 PM Urgent!!",Critical
+T0462,Report export slow. The monthly sales export takes 5 minutes Please help.,Medium
+T0708,Footer link outdated. The footer still links to last year's offers page,Low
+T0230,Profile photo upload fails. Uploading a PNG profile photo shows an error Customer called twice.,Medium
+T0772,Footer link outdated. The footer still links to last year's offers page,Low
+T0777,Data breach suspected. We see logins from unknown locations on admin accounts,High
+T0120,"Typo on About page. The About page says ""Seanergy"" with a spelling mistake in one place Urgent!!",Low
+T0753,Login fails for some users. Users on older Android versions cannot log in Thanks.,Critical
+T0099,Report export slow. The monthly sales export takes 5 minutes Customer called twice.,Medium
+T0690,"Search results not relevant. Searching for ""mouse"" shows bedsheets first Not sure if it's related.",Medium
+T0214,Font too small on FAQ. FAQ answers are hard to read on mobile Please help.,Low
+T0545,Login fails for some users. Users on older Android versions cannot log in Urgent!!,High
+T0287,Wrong delivery date shown. Order O100421 shows the wrong expected delivery date Customer called twice.,Medium
+T0129,"Typo on About page. The About page says ""Seanergy"" with a spelling mistake in one place Customer called twice.",Low
+T0749,Report export slow. The monthly sales export takes 5 minutes Raised by support team.,Medium
+T0565,Invoice amounts wrong. GST is calculated twice on invoices for some orders Thanks.,High
+T0103,Add dark mode. Request to add a dark mode option in settings Raised by support team.,Low
+T0341,Invoice amounts wrong. GST is calculated twice on invoices for some orders Customer called twice.,Medium
+T0098,Email notifications delayed. Order confirmation emails arrive an hour late Seen since morning.,Medium
+T0335,Report export slow. The monthly sales export takes 5 minutes Seen since morning.,Medium
+T0139,Font too small on FAQ. FAQ answers are hard to read on mobile Raised by support team.,Low
+T0240,Email notifications delayed. Order confirmation emails arrive an hour late Thanks.,Medium
+T0465,Footer link outdated. The footer still links to last year's offers page Thanks.,Low
+T0773,Email notifications delayed. Order confirmation emails arrive an hour late Raised by support team.,Medium
+T0059,Invoice amounts wrong. GST is calculated twice on invoices for some orders Urgent!!,High
+T0421,Footer link outdated. The footer still links to last year's offers page Please help.,Low
+T0202,Cannot reset password. Several users say the reset email never arrives Thanks.,High
+T0249,"Typo on About page. The About page says ""Seanergy"" with a spelling mistake in one place Seen since morning.",Low
+T0614,Wrong delivery date shown. Order O100682 shows the wrong expected delivery date,Medium
+T0113,Font too small on FAQ. FAQ answers are hard to read on mobile Thanks.,Low
+T0735,"Search results not relevant. Searching for ""mouse"" shows bedsheets first",Medium
+T0387,"Orders not syncing to warehouse. No orders have reached the warehouse system since last night, dispatch is blocked Customer called twice.",Critical
+T0625,Profile photo upload fails. Uploading a PNG profile photo shows an error,Medium
+T0596,"Search results not relevant. Searching for ""mouse"" shows bedsheets first Not sure if it's related.",Medium
+T0074,"Search results not relevant. Searching for ""mouse"" shows bedsheets first",Medium
+T0668,"Typo on About page. The About page says ""Seanergy"" with a spelling mistake in one place Raised by support team.",Medium
+T0376,Invoice amounts wrong. GST is calculated twice on invoices for some orders Please help.,Medium
+T0281,Footer link outdated. The footer still links to last year's offers page Not sure if it's related.,Low
+T0061,"Search results not relevant. Searching for ""mouse"" shows bedsheets first Please help.",Medium
+T0579,"Typo on About page. The About page says ""Seanergy"" with a spelling mistake in one place Raised by support team.",Low
+T0786,Font too small on FAQ. FAQ answers are hard to read on mobile Urgent!!,Low
+T0788,Change button colour. Please make the Save button blue to match the brand Thanks.,Low
+T0540,Add dark mode. Request to add a dark mode option in settings URGENT please fix today,Low
+T0168,Slow checkout. Checkout takes over 30 seconds during evening hours Please help.,High
+T0109,Wrong delivery date shown. Order O100228 shows the wrong expected delivery date Please help.,Medium
+T0502,"Search results not relevant. Searching for ""mouse"" shows bedsheets first Raised by support team.",Medium
+T0493,"Search results not relevant. Searching for ""mouse"" shows bedsheets first Seen since morning.",Medium
+T0041,Footer link outdated. The footer still links to last year's offers page,Low
+T0065,Profile photo upload fails. Uploading a PNG profile photo shows an error,Medium
+T0036,Font too small on FAQ. FAQ answers are hard to read on mobile Customer called twice.,Low
+T0060,Report export slow. The monthly sales export takes 5 minutes Thanks.,Medium
+T0155,Cannot reset password. Several users say the reset email never arrives Not sure if it's related.,High
+T0275,Add dark mode. Request to add a dark mode option in settings Thanks.,Low
+T0769,Change button colour. Please make the Save button blue to match the brand,Low
+T0333,"Search results not relevant. Searching for ""mouse"" shows bedsheets first Raised by support team.",Medium
+T0494,Login fails for some users. Users on older Android versions cannot log in Raised by support team.,High
+T0012,Footer link outdated. The footer still links to last year's offers page Urgent!!,Low
+T0161,"Orders not syncing to warehouse. No orders have reached the warehouse system since last night, dispatch is blocked",Critical
+T0159,Invoice amounts wrong. GST is calculated twice on invoices for some orders Customer called twice.,High
+T0730,Footer link outdated. The footer still links to last year's offers page URGENT please fix today,Low
+T0656,"Payment gateway down. Customers cannot pay at checkout, all payments failing since 2 PM Please help.",Critical
+T0270,Login fails for some users. Users on older Android versions cannot log in Please help.,High
+T0525,"Orders not syncing to warehouse. No orders have reached the warehouse system since 9 AM, dispatch is blocked Seen since morning.",Critical
+T0479,Invoice amounts wrong. GST is calculated twice on invoices for some orders Please help.,High
+T0431,"Typo on About page. The About page says ""Seanergy"" with a spelling mistake in one place Thanks.",Low
+T0118,Report export slow. The monthly sales export takes 5 minutes Not sure if it's related.,Medium
+T0244,"Typo on About page. The About page says ""Seanergy"" with a spelling mistake in one place",Low
+T0221,Email notifications delayed. Order confirmation emails arrive an hour late Seen since morning.,Medium
+T0487,Invoice amounts wrong. GST is calculated twice on invoices for some orders Raised by support team.,High
+T0366,Wrong delivery date shown. Order O100428 shows the wrong expected delivery date,Medium
+T0578,Font too small on FAQ. FAQ answers are hard to read on mobile URGENT please fix today,Low
+T0612,Profile photo upload fails. Uploading a PNG profile photo shows an error Please help.,Medium
+T0106,"Search results not relevant. Searching for ""mouse"" shows bedsheets first",Medium
+T0713,Footer link outdated. The footer still links to last year's offers page URGENT please fix today,Low
+T0051,Production site not loading. The main website shows a 500 error for every user Not sure if it's related.,Critical
+T0435,Cannot reset password. Several users say the reset email never arrives Thanks.,High
+T0699,Profile photo upload fails. Uploading a PNG profile photo shows an error Raised by support team.,Medium
+T0158,Email notifications delayed. Order confirmation emails arrive an hour late,Medium
+T0108,Footer link outdated. The footer still links to last year's offers page Seen since morning.,Low
+T0380,Email notifications delayed. Order confirmation emails arrive an hour late Please help.,Medium
+T0122,Slow checkout. Checkout takes over 30 seconds during evening hours Not sure if it's related.,High
+T0064,Profile photo upload fails. Uploading a PNG profile photo shows an error Urgent!!,Medium
+T0182,Font too small on FAQ. FAQ answers are hard to read on mobile Customer called twice.,Low
+T0732,Cannot reset password. Several users say the reset email never arrives Please help.,High
+T0140,Profile photo upload fails. Uploading a PNG profile photo shows an error Customer called twice.,Medium
+T0553,Change button colour. Please make the Save button blue to match the brand Raised by support team.,Low
+T0008,Footer link outdated. The footer still links to last year's offers page Thanks.,Low
+T0482,Report export slow. The monthly sales export takes 5 minutes Please help.,Medium
+T0456,App crashes on launch for all users. After the update the mobile app crashes immediately on open,Critical
+T0092,"Refund not processed. Customer refund for order O100051 pending for 10 days, customer escalated Thanks.",High
+T0372,Profile photo upload fails. Uploading a PNG profile photo shows an error Urgent!!,Medium
+T0646,Wrong delivery date shown. Order O100538 shows the wrong expected delivery date,Medium
+T0568,"Refund not processed. Customer refund for order O100684 pending for 10 days, customer escalated Raised by support team.",Critical
+T0778,Email notifications delayed. Order confirmation emails arrive an hour late Thanks.,Medium
+T0007,Footer link outdated. The footer still links to last year's offers page Not sure if it's related.,Low
+T0445,Report export slow. The monthly sales export takes 5 minutes Raised by support team.,Medium
+T0574,Font too small on FAQ. FAQ answers are hard to read on mobile Thanks.,Low
+T0623,Invoice amounts wrong. GST is calculated twice on invoices for some orders Customer called twice.,High
+T0652,Font too small on FAQ. FAQ answers are hard to read on mobile Not sure if it's related.,Low
+T0367,"Search results not relevant. Searching for ""mouse"" shows bedsheets first Please help.",Medium
+T0184,Cannot reset password. Several users say the reset email never arrives Urgent!!,High
+T0426,App crashes on launch for all users. After the update the mobile app crashes immediately on open Thanks.,Critical
+T0162,Login fails for some users. Users on older Android versions cannot log in Thanks.,High
+T0658,Report export slow. The monthly sales export takes 5 minutes Please help.,Medium
+T0211,Invoice amounts wrong. GST is calculated twice on invoices for some orders Customer called twice.,High
+T0736,Wrong delivery date shown. Order O101117 shows the wrong expected delivery date Raised by support team.,Medium
+T0174,"Payment gateway down. Customers cannot pay at checkout, all payments failing since last night Raised by support team.",Critical
+T0218,Font too small on FAQ. FAQ answers are hard to read on mobile Please help.,Low
+T0580,"Search results not relevant. Searching for ""mouse"" shows bedsheets first Thanks.",Low
+T0025,App crashes on launch for all users. After the update the mobile app crashes immediately on open Please help.,Critical
+T0585,"Search results not relevant. Searching for ""mouse"" shows bedsheets first Please help.",Medium
+T0592,Data breach suspected. We see logins from unknown locations on admin accounts Seen since morning.,Critical
+T0651,Report export slow. The monthly sales export takes 5 minutes Urgent!!,Medium
+T0236,Cannot reset password. Several users say the reset email never arrives,High
+T0478,"Refund not processed. Customer refund for order O100586 pending for 10 days, customer escalated Not sure if it's related.",High
+T0680,Footer link outdated. The footer still links to last year's offers page URGENT please fix today,Low
+T0598,Profile photo upload fails. Uploading a PNG profile photo shows an error Raised by support team.,Medium
+T0559,Footer link outdated. The footer still links to last year's offers page Customer called twice.,Low
+T0017,Cannot reset password. Several users say the reset email never arrives Customer called twice.,High
+T0198,"Search results not relevant. Searching for ""mouse"" shows bedsheets first Please help.",Medium
+T0377,Cannot reset password. Several users say the reset email never arrives Thanks.,High
+T0004,Production site not loading. The main website shows a 500 error for every user Not sure if it's related.,Critical
+T0095,Slow checkout. Checkout takes over 30 seconds during evening hours Please help.,High
+T0728,Cannot reset password. Several users say the reset email never arrives Raised by support team.,High
+T0133,"Typo on About page. The About page says ""Seanergy"" with a spelling mistake in one place URGENT please fix today",Low
+T0618,App crashes on launch for all users. After the update the mobile app crashes immediately on open Thanks.,Critical
+T0606,Footer link outdated. The footer still links to last year's offers page Please help.,Low
+T0707,Report export slow. The monthly sales export takes 5 minutes Customer called twice.,Medium
+T0178,Slow checkout. Checkout takes over 30 seconds during evening hours Seen since morning.,High
+T0673,Cannot reset password. Several users say the reset email never arrives Not sure if it's related.,High
+T0557,Cannot reset password. Several users say the reset email never arrives Not sure if it's related.,High
+T0332,Slow checkout. Checkout takes over 30 seconds during evening hours Customer called twice.,High
+T0371,Font too small on FAQ. FAQ answers are hard to read on mobile Raised by support team.,Low
+T0485,Email notifications delayed. Order confirmation emails arrive an hour late Customer called twice.,Medium
+T0314,Slow checkout. Checkout takes over 30 seconds during evening hours Seen since morning.,High
+T0692,"Search results not relevant. Searching for ""mouse"" shows bedsheets first Customer called twice.",Medium
+T0712,Font too small on FAQ. FAQ answers are hard to read on mobile Not sure if it's related.,Low
+T0710,Slow checkout. Checkout takes over 30 seconds during evening hours Not sure if it's related.,High
+T0151,Footer link outdated. The footer still links to last year's offers page Thanks.,Low
+T0189,Email notifications delayed. Order confirmation emails arrive an hour late Seen since morning.,Medium
+T0378,Data breach suspected. We see logins from unknown locations on admin accounts Urgent!!,High
+T0451,Report export slow. The monthly sales export takes 5 minutes Raised by support team.,Medium
+T0227,Footer link outdated. The footer still links to last year's offers page Urgent!!,Low
+T0776,Profile photo upload fails. Uploading a PNG profile photo shows an error,Medium
+T0381,Profile photo upload fails. Uploading a PNG profile photo shows an error Thanks.,Medium
+T0016,Profile photo upload fails. Uploading a PNG profile photo shows an error Raised by support team.,Medium
+T0524,"Typo on About page. The About page says ""Seanergy"" with a spelling mistake in one place",Low
+T0029,Email notifications delayed. Order confirmation emails arrive an hour late Raised by support team.,Medium
+T0534,Report export slow. The monthly sales export takes 5 minutes Please help.,High
+T0308,Email notifications delayed. Order confirmation emails arrive an hour late Not sure if it's related.,Medium
+T0770,Add dark mode. Request to add a dark mode option in settings Urgent!!,Low
+T0042,Invoice amounts wrong. GST is calculated twice on invoices for some orders Not sure if it's related.,High
+T0102,Cannot reset password. Several users say the reset email never arrives Urgent!!,High
+T0049,"Search results not relevant. Searching for ""mouse"" shows bedsheets first",Medium
+T0476,Font too small on FAQ. FAQ answers are hard to read on mobile Seen since morning.,Low
+T0144,Report export slow. The monthly sales export takes 5 minutes Please help.,Medium
+T0331,Change button colour. Please make the Save button blue to match the brand Please help.,Low
+T0602,"Search results not relevant. Searching for ""mouse"" shows bedsheets first Please help.",Medium
+T0058,Profile photo upload fails. Uploading a PNG profile photo shows an error Not sure if it's related.,Medium
+T0454,"Typo on About page. The About page says ""Seanergy"" with a spelling mistake in one place URGENT please fix today",Low
+T0683,Wrong delivery date shown. Order O100647 shows the wrong expected delivery date Urgent!!,Medium
+T0080,"Search results not relevant. Searching for ""mouse"" shows bedsheets first",Medium
+T0396,Report export slow. The monthly sales export takes 5 minutes Customer called twice.,Medium
+T0027,Wrong delivery date shown. Order O100199 shows the wrong expected delivery date,Medium
+T0443,Production site not loading. The main website shows a 500 error for every user Seen since morning.,Critical
+T0486,Footer link outdated. The footer still links to last year's offers page Seen since morning.,Low
+T0677,Font too small on FAQ. FAQ answers are hard to read on mobile Seen since morning.,Low
+T0386,Wrong delivery date shown. Order O100014 shows the wrong expected delivery date Seen since morning.,Medium
+T0513,Slow checkout. Checkout takes over 30 seconds during evening hours Raised by support team.,High
+T0223,Add dark mode. Request to add a dark mode option in settings URGENT please fix today,Low
+T0665,Slow checkout. Checkout takes over 30 seconds during evening hours Raised by support team.,High
+T0360,Slow checkout. Checkout takes over 30 seconds during evening hours,High
+T0572,Font too small on FAQ. FAQ answers are hard to read on mobile URGENT please fix today,Low
+T0243,Login fails for some users. Users on older Android versions cannot log in,High
+T0641,Report export slow. The monthly sales export takes 5 minutes Thanks.,Medium
+T0724,Footer link outdated. The footer still links to last year's offers page Please help.,Low
+T0307,Invoice amounts wrong. GST is calculated twice on invoices for some orders Urgent!!,Medium
+T0188,Login fails for some users. Users on older Android versions cannot log in Raised by support team.,High
+T0449,Add dark mode. Request to add a dark mode option in settings Not sure if it's related.,Low
+T0495,Login fails for some users. Users on older Android versions cannot log in Not sure if it's related.,High
+T0343,"Search results not relevant. Searching for ""mouse"" shows bedsheets first Please help.",Medium
+T0382,Profile photo upload fails. Uploading a PNG profile photo shows an error Customer called twice.,Medium
+T0309,Login fails for some users. Users on older Android versions cannot log in Thanks.,High
+T0795,"Search results not relevant. Searching for ""mouse"" shows bedsheets first Seen since morning.",Medium
+T0766,Email notifications delayed. Order confirmation emails arrive an hour late Please help.,Medium
+T0457,Data breach suspected. We see logins from unknown locations on admin accounts Raised by support team.,Critical
+T0660,Data breach suspected. We see logins from unknown locations on admin accounts Seen since morning.,Critical
+T0794,Login fails for some users. Users on older Android versions cannot log in Seen since morning.,High
+T0715,Wrong delivery date shown. Order O100709 shows the wrong expected delivery date Urgent!!,Medium
+T0447,Font too small on FAQ. FAQ answers are hard to read on mobile Raised by support team.,Low
+T0508,"Refund not processed. Customer refund for order O100763 pending for 10 days, customer escalated Not sure if it's related.",High
+T0498,"Payment gateway down. Customers cannot pay at checkout, all payments failing since 2 PM Not sure if it's related.",Critical
+T0705,Change button colour. Please make the Save button blue to match the brand,Low
+T0023,"Typo on About page. The About page says ""Seanergy"" with a spelling mistake in one place Not sure if it's related.",Low
+T0655,Add dark mode. Request to add a dark mode option in settings Please help.,Low
+T0292,Change button colour. Please make the Save button blue to match the brand,Low
+T0035,Font too small on FAQ. FAQ answers are hard to read on mobile,Low
+T0194,Footer link outdated. The footer still links to last year's offers page URGENT please fix today,Low
+T0771,Slow checkout. Checkout takes over 30 seconds during evening hours Raised by support team.,High
+T0156,Change button colour. Please make the Save button blue to match the brand Raised by support team.,Low
+T0781,Profile photo upload fails. Uploading a PNG profile photo shows an error Please help.,Medium
+T0399,Footer link outdated. The footer still links to last year's offers page Thanks.,Low
+T0703,Font too small on FAQ. FAQ answers are hard to read on mobile Raised by support team.,Low
+T0209,Profile photo upload fails. Uploading a PNG profile photo shows an error Customer called twice.,Medium
+T0610,"Payment gateway down. Customers cannot pay at checkout, all payments failing since last night Please help.",Critical
+T0657,Cannot reset password. Several users say the reset email never arrives Thanks.,High
+T0791,"Typo on About page. The About page says ""Seanergy"" with a spelling mistake in one place",Low
+T0702,Invoice amounts wrong. GST is calculated twice on invoices for some orders Customer called twice.,High
+T0537,"Typo on About page. The About page says ""Seanergy"" with a spelling mistake in one place Not sure if it's related.",Low
+T0075,Add dark mode. Request to add a dark mode option in settings Urgent!!,Low
+T0404,Slow checkout. Checkout takes over 30 seconds during evening hours Seen since morning.,High
+T0420,Email notifications delayed. Order confirmation emails arrive an hour late Not sure if it's related.,High
+T0097,Profile photo upload fails. Uploading a PNG profile photo shows an error Seen since morning.,Medium
+T0745,Report export slow. The monthly sales export takes 5 minutes,High
+T0423,Font too small on FAQ. FAQ answers are hard to read on mobile Please help.,Low
+T0021,Invoice amounts wrong. GST is calculated twice on invoices for some orders Please help.,High
+T0119,Font too small on FAQ. FAQ answers are hard to read on mobile Seen since morning.,Low
+T0544,Email notifications delayed. Order confirmation emails arrive an hour late Not sure if it's related.,Medium
+T0622,Change button colour. Please make the Save button blue to match the brand Seen since morning.,Low
+T0354,Login fails for some users. Users on older Android versions cannot log in Thanks.,High
+T0693,"Orders not syncing to warehouse. No orders have reached the warehouse system since 2 PM, dispatch is blocked Raised by support team.",Critical
+T0077,Change button colour. Please make the Save button blue to match the brand URGENT please fix today,Low
+T0747,Report export slow. The monthly sales export takes 5 minutes Not sure if it's related.,Medium
+T0563,Wrong delivery date shown. Order O101095 shows the wrong expected delivery date Thanks.,Medium
+T0601,Email notifications delayed. Order confirmation emails arrive an hour late Thanks.,Medium
+T0313,Wrong delivery date shown. Order O100849 shows the wrong expected delivery date Raised by support team.,Medium
+T0237,Add dark mode. Request to add a dark mode option in settings Raised by support team.,Low
+T0066,Wrong delivery date shown. Order O100533 shows the wrong expected delivery date Urgent!!,Medium
+T0217,Report export slow. The monthly sales export takes 5 minutes Seen since morning.,Medium
+T0667,Report export slow. The monthly sales export takes 5 minutes Customer called twice.,High
+T0297,Invoice amounts wrong. GST is calculated twice on invoices for some orders Raised by support team.,High
+T0019,Wrong delivery date shown. Order O100118 shows the wrong expected delivery date,Medium
+T0461,Login fails for some users. Users on older Android versions cannot log in,High
+T0717,Email notifications delayed. Order confirmation emails arrive an hour late Urgent!!,Medium
+T0258,Report export slow. The monthly sales export takes 5 minutes Not sure if it's related.,Medium
+T0466,"Refund not processed. Customer refund for order O100045 pending for 10 days, customer escalated Please help.",High
+T0760,"Orders not syncing to warehouse. No orders have reached the warehouse system since last night, dispatch is blocked Urgent!!",Critical
+T0442,Wrong delivery date shown. Order O100209 shows the wrong expected delivery date Raised by support team.,Medium
+T0197,Wrong delivery date shown. Order O100025 shows the wrong expected delivery date Raised by support team.,Medium
+T0037,"Typo on About page. The About page says ""Seanergy"" with a spelling mistake in one place Seen since morning.",Low
+T0078,Invoice amounts wrong. GST is calculated twice on invoices for some orders Customer called twice.,High
+T0650,"Search results not relevant. Searching for ""mouse"" shows bedsheets first Please help.",High
+T0224,Email notifications delayed. Order confirmation emails arrive an hour late Please help.,Medium
+T0521,Change button colour. Please make the Save button blue to match the brand Not sure if it's related.,Low
+T0385,"Search results not relevant. Searching for ""mouse"" shows bedsheets first Thanks.",Medium
+T0696,Wrong delivery date shown. Order O100023 shows the wrong expected delivery date Customer called twice.,Medium
+T0394,Email notifications delayed. Order confirmation emails arrive an hour late Not sure if it's related.,Medium
+T0128,Font too small on FAQ. FAQ answers are hard to read on mobile Seen since morning.,Low
+T0436,Report export slow. The monthly sales export takes 5 minutes Raised by support team.,Medium
+T0591,"Orders not syncing to warehouse. No orders have reached the warehouse system since 9 AM, dispatch is blocked Seen since morning.",Critical
+T0391,Wrong delivery date shown. Order O101149 shows the wrong expected delivery date Please help.,Medium
+T0685,"Typo on About page. The About page says ""Seanergy"" with a spelling mistake in one place URGENT please fix today",Low
+T0532,Email notifications delayed. Order confirmation emails arrive an hour late,High
+T0112,"Refund not processed. Customer refund for order O100003 pending for 10 days, customer escalated Please help.",High
+T0225,Slow checkout. Checkout takes over 30 seconds during evening hours Customer called twice.,High
+T0550,Profile photo upload fails. Uploading a PNG profile photo shows an error Raised by support team.,Medium
+T0594,Add dark mode. Request to add a dark mode option in settings Raised by support team.,Low
+T0020,Slow checkout. Checkout takes over 30 seconds during evening hours Not sure if it's related.,High
+T0088,Change button colour. Please make the Save button blue to match the brand Thanks.,Low
+T0375,Font too small on FAQ. FAQ answers are hard to read on mobile Customer called twice.,Low
+T0245,Invoice amounts wrong. GST is calculated twice on invoices for some orders Thanks.,High
+T0473,"Search results not relevant. Searching for ""mouse"" shows bedsheets first Customer called twice.",Medium
+T0691,Change button colour. Please make the Save button blue to match the brand Customer called twice.,Low
+T0110,Invoice amounts wrong. GST is calculated twice on invoices for some orders Urgent!!,Medium
+T0357,Footer link outdated. The footer still links to last year's offers page Thanks.,Low
+T0298,Profile photo upload fails. Uploading a PNG profile photo shows an error Customer called twice.,Medium
+T0629,Login fails for some users. Users on older Android versions cannot log in Urgent!!,High
+T0228,Add dark mode. Request to add a dark mode option in settings Urgent!!,Low
+T0259,Wrong delivery date shown. Order O100496 shows the wrong expected delivery date Seen since morning.,Medium
+T0564,Change button colour. Please make the Save button blue to match the brand,Low
+T0675,Profile photo upload fails. Uploading a PNG profile photo shows an error,Medium
+T0398,Wrong delivery date shown. Order O100023 shows the wrong expected delivery date Seen since morning.,Medium
+T0509,Wrong delivery date shown. Order O100616 shows the wrong expected delivery date Customer called twice.,Medium
+T0164,Slow checkout. Checkout takes over 30 seconds during evening hours Raised by support team.,High
+T0661,Wrong delivery date shown. Order O100674 shows the wrong expected delivery date Thanks.,Medium
+T0628,Wrong delivery date shown. Order O100375 shows the wrong expected delivery date Thanks.,Medium
+T0175,"Typo on About page. The About page says ""Seanergy"" with a spelling mistake in one place Customer called twice.",Low
+T0674,Report export slow. The monthly sales export takes 5 minutes Please help.,Medium
+T0785,Wrong delivery date shown. Order O101081 shows the wrong expected delivery date Please help.,Medium
+T0434,Production site not loading. The main website shows a 500 error for every user Please help.,Critical
+T0743,Login fails for some users. Users on older Android versions cannot log in Urgent!!,High
+T0022,Report export slow. The monthly sales export takes 5 minutes Thanks.,Medium
+T0024,"Typo on About page. The About page says ""Seanergy"" with a spelling mistake in one place Please help.",Low
+T0147,Add dark mode. Request to add a dark mode option in settings Raised by support team.,Low
+T0199,Wrong delivery date shown. Order O100854 shows the wrong expected delivery date Not sure if it's related.,Medium
+T0057,Email notifications delayed. Order confirmation emails arrive an hour late Please help.,Low
+T0639,Email notifications delayed. Order confirmation emails arrive an hour late Raised by support team.,Medium
+T0361,Login fails for some users. Users on older Android versions cannot log in,High
+T0056,"Search results not relevant. Searching for ""mouse"" shows bedsheets first Thanks.",Medium
+T0349,"Search results not relevant. Searching for ""mouse"" shows bedsheets first Thanks.",Medium
+T0203,Footer link outdated. The footer still links to last year's offers page Thanks.,Medium
+T0319,"Typo on About page. The About page says ""Seanergy"" with a spelling mistake in one place URGENT please fix today",Low
+T0571,Footer link outdated. The footer still links to last year's offers page URGENT please fix today,Low
+T0408,Report export slow. The monthly sales export takes 5 minutes Raised by support team.,Medium
+T0087,Footer link outdated. The footer still links to last year's offers page Urgent!!,Low
+T0050,"Search results not relevant. Searching for ""mouse"" shows bedsheets first Seen since morning.",Medium
+T0504,"Refund not processed. Customer refund for order O100404 pending for 10 days, customer escalated",High
+T0662,Wrong delivery date shown. Order O100766 shows the wrong expected delivery date Urgent!!,Medium
+T0312,"Search results not relevant. Searching for ""mouse"" shows bedsheets first Customer called twice.",Medium
+T0137,"Refund not processed. Customer refund for order O100048 pending for 10 days, customer escalated Thanks.",High
+T0107,Report export slow. The monthly sales export takes 5 minutes Seen since morning.,Medium
+T0737,Wrong delivery date shown. Order O100592 shows the wrong expected delivery date Raised by support team.,Medium
+T0284,Wrong delivery date shown. Order O100167 shows the wrong expected delivery date,Medium
+T0324,Invoice amounts wrong. GST is calculated twice on invoices for some orders Customer called twice.,Medium
+T0649,"Refund not processed. Customer refund for order O100836 pending for 10 days, customer escalated Raised by support team.",High
+T0575,"Typo on About page. The About page says ""Seanergy"" with a spelling mistake in one place Thanks.",Low
+T0468,Add dark mode. Request to add a dark mode option in settings URGENT please fix today,Low
+T0176,Email notifications delayed. Order confirmation emails arrive an hour late,Medium
+T0345,"Search results not relevant. Searching for ""mouse"" shows bedsheets first Not sure if it's related.",Medium
+T0733,Font too small on FAQ. FAQ answers are hard to read on mobile Customer called twice.,Low
+T0792,Email notifications delayed. Order confirmation emails arrive an hour late Thanks.,High
+T0117,Email notifications delayed. Order confirmation emails arrive an hour late Customer called twice.,Medium
+T0790,Report export slow. The monthly sales export takes 5 minutes Thanks.,Medium
+T0028,Profile photo upload fails. Uploading a PNG profile photo shows an error Raised by support team.,Medium
+T0142,Report export slow. The monthly sales export takes 5 minutes Please help.,Medium
+T0763,Login fails for some users. Users on older Android versions cannot log in Seen since morning.,High
+T0260,Font too small on FAQ. FAQ answers are hard to read on mobile Not sure if it's related.,Low
+T0072,Email notifications delayed. Order confirmation emails arrive an hour late,Medium
+T0721,Report export slow. The monthly sales export takes 5 minutes Please help.,Medium
+T0448,"Refund not processed. Customer refund for order O100282 pending for 10 days, customer escalated Please help.",High
+T0241,Add dark mode. Request to add a dark mode option in settings Raised by support team.,Medium
+T0671,Email notifications delayed. Order confirmation emails arrive an hour late Please help.,Medium
+T0599,Wrong delivery date shown. Order O100237 shows the wrong expected delivery date Urgent!!,Medium
+T0171,"Search results not relevant. Searching for ""mouse"" shows bedsheets first Not sure if it's related.",Medium
+T0752,Report export slow. The monthly sales export takes 5 minutes,Medium
+T0500,Wrong delivery date shown. Order O100491 shows the wrong expected delivery date Please help.,Medium
+T0440,"Refund not processed. Customer refund for order O100416 pending for 10 days, customer escalated Urgent!!",High
+T0321,Report export slow. The monthly sales export takes 5 minutes Thanks.,Medium
+T0775,Report export slow. The monthly sales export takes 5 minutes,Medium
+T0630,Wrong delivery date shown. Order O100185 shows the wrong expected delivery date Thanks.,Medium
+T0134,Wrong delivery date shown. Order O100761 shows the wrong expected delivery date,Medium
+T0316,Font too small on FAQ. FAQ answers are hard to read on mobile Not sure if it's related.,Low
+T0273,Wrong delivery date shown. Order O100339 shows the wrong expected delivery date Please help.,Medium
+T0179,Cannot reset password. Several users say the reset email never arrives Please help.,High
+T0607,Slow checkout. Checkout takes over 30 seconds during evening hours,High
+T0401,"Search results not relevant. Searching for ""mouse"" shows bedsheets first Urgent!!",Medium
+T0784,Report export slow. The monthly sales export takes 5 minutes Please help.,Medium
+T0262,"Search results not relevant. Searching for ""mouse"" shows bedsheets first Customer called twice.",Medium
+T0327,Add dark mode. Request to add a dark mode option in settings URGENT please fix today,Low
+T0488,Wrong delivery date shown. Order O101051 shows the wrong expected delivery date Seen since morning.,Medium
+T0768,Email notifications delayed. Order confirmation emails arrive an hour late Seen since morning.,Medium
+T0370,Slow checkout. Checkout takes over 30 seconds during evening hours Seen since morning.,High
+T0779,Slow checkout. Checkout takes over 30 seconds during evening hours,High
+T0645,Login fails for some users. Users on older Android versions cannot log in,High
+T0546,Data breach suspected. We see logins from unknown locations on admin accounts Please help.,Critical
+T0491,Change button colour. Please make the Save button blue to match the brand Urgent!!,Low
+T0581,Email notifications delayed. Order confirmation emails arrive an hour late Customer called twice.,Medium
+T0096,Login fails for some users. Users on older Android versions cannot log in Raised by support team.,High
+T0263,"Refund not processed. Customer refund for order O100138 pending for 10 days, customer escalated Urgent!!",High
+T0644,Font too small on FAQ. FAQ answers are hard to read on mobile Customer called twice.,Low
+T0043,"Payment gateway down. Customers cannot pay at checkout, all payments failing since 9 AM Please help.",Critical
+T0687,Cannot reset password. Several users say the reset email never arrives Please help.,High
+T0038,Change button colour. Please make the Save button blue to match the brand Urgent!!,Low
+T0347,Wrong delivery date shown. Order O100734 shows the wrong expected delivery date Not sure if it's related.,Medium
+T0187,Report export slow. The monthly sales export takes 5 minutes,Medium
+T0169,Profile photo upload fails. Uploading a PNG profile photo shows an error,Medium
+T0624,"Search results not relevant. Searching for ""mouse"" shows bedsheets first Please help.",Medium
+T0458,"Payment gateway down. Customers cannot pay at checkout, all payments failing since 2 PM Customer called twice.",Critical
+T0542,"Typo on About page. The About page says ""Seanergy"" with a spelling mistake in one place Please help.",Low
+T0756,Cannot reset password. Several users say the reset email never arrives,High
+T0474,"Refund not processed. Customer refund for order O100199 pending for 10 days, customer escalated Urgent!!",High
+T0111,Slow checkout. Checkout takes over 30 seconds during evening hours Urgent!!,High
+T0030,Report export slow. The monthly sales export takes 5 minutes Please help.,Medium
+T0185,Email notifications delayed. Order confirmation emails arrive an hour late Urgent!!,Medium
+T0146,Change button colour. Please make the Save button blue to match the brand Not sure if it's related.,Low
+T0170,Add dark mode. Request to add a dark mode option in settings Seen since morning.,Low
+T0672,Wrong delivery date shown. Order O101062 shows the wrong expected delivery date Seen since morning.,Medium
+T0397,Invoice amounts wrong. GST is calculated twice on invoices for some orders Thanks.,High
+T0340,Footer link outdated. The footer still links to last year's offers page Urgent!!,Low
+T0679,Add dark mode. Request to add a dark mode option in settings Seen since morning.,Low
+T0407,Change button colour. Please make the Save button blue to match the brand URGENT please fix today,Low
+T0153,Wrong delivery date shown. Order O100406 shows the wrong expected delivery date Urgent!!,Low
+T0515,Footer link outdated. The footer still links to last year's offers page Urgent!!,Low
+T0048,Profile photo upload fails. Uploading a PNG profile photo shows an error Raised by support team.,Medium
+T0711,Footer link outdated. The footer still links to last year's offers page Customer called twice.,Low
+T0561,Font too small on FAQ. FAQ answers are hard to read on mobile Urgent!!,Low
+T0207,Footer link outdated. The footer still links to last year's offers page URGENT please fix today,Low
+T0505,Change button colour. Please make the Save button blue to match the brand Please help.,Low
+T0566,Profile photo upload fails. Uploading a PNG profile photo shows an error Not sure if it's related.,Medium
+T0531,Slow checkout. Checkout takes over 30 seconds during evening hours Please help.,High
+T0350,Report export slow. The monthly sales export takes 5 minutes Seen since morning.,Medium
+T0286,Profile photo upload fails. Uploading a PNG profile photo shows an error Raised by support team.,Medium
+T0499,Change button colour. Please make the Save button blue to match the brand URGENT please fix today,Low
+T0530,Report export slow. The monthly sales export takes 5 minutes Raised by support team.,Medium
+T0234,Data breach suspected. We see logins from unknown locations on admin accounts Please help.,Critical
+T0538,Login fails for some users. Users on older Android versions cannot log in Seen since morning.,Medium
+T0416,Wrong delivery date shown. Order O100613 shows the wrong expected delivery date Please help.,High
+T0254,"Search results not relevant. Searching for ""mouse"" shows bedsheets first Not sure if it's related.",Medium
+T0011,Email notifications delayed. Order confirmation emails arrive an hour late Raised by support team.,Medium
+T0337,Wrong delivery date shown. Order O100358 shows the wrong expected delivery date Urgent!!,Medium
+T0741,"Typo on About page. The About page says ""Seanergy"" with a spelling mistake in one place URGENT please fix today",Low
+T0076,Footer link outdated. The footer still links to last year's offers page Urgent!!,Low
+T0638,Add dark mode. Request to add a dark mode option in settings Thanks.,Low
+T0255,Profile photo upload fails. Uploading a PNG profile photo shows an error Not sure if it's related.,Medium
+T0490,Font too small on FAQ. FAQ answers are hard to read on mobile Customer called twice.,Low
+T0300,Email notifications delayed. Order confirmation emails arrive an hour late Please help.,Medium
+T0422,Change button colour. Please make the Save button blue to match the brand Customer called twice.,Low
+T0082,"Refund not processed. Customer refund for order O100106 pending for 10 days, customer escalated Not sure if it's related.",High
+T0363,"Typo on About page. The About page says ""Seanergy"" with a spelling mistake in one place URGENT please fix today",Low
+T0567,Invoice amounts wrong. GST is calculated twice on invoices for some orders Raised by support team.,High
+T0597,Cannot reset password. Several users say the reset email never arrives Customer called twice.,High
+T0257,Profile photo upload fails. Uploading a PNG profile photo shows an error Urgent!!,Medium
+T0283,Slow checkout. Checkout takes over 30 seconds during evening hours Thanks.,Critical
+T0166,Wrong delivery date shown. Order O100971 shows the wrong expected delivery date Please help.,Medium
+T0518,"Search results not relevant. Searching for ""mouse"" shows bedsheets first Urgent!!",Medium
+T0232,Report export slow. The monthly sales export takes 5 minutes Thanks.,Medium
+T0754,Font too small on FAQ. FAQ answers are hard to read on mobile Not sure if it's related.,Low
+T0611,Report export slow. The monthly sales export takes 5 minutes Urgent!!,Medium
+T0282,Font too small on FAQ. FAQ answers are hard to read on mobile,Low
+T0425,Invoice amounts wrong. GST is calculated twice on invoices for some orders Thanks.,High
+T0403,Footer link outdated. The footer still links to last year's offers page Seen since morning.,Low
+T0782,Add dark mode. Request to add a dark mode option in settings Urgent!!,Low
+T0047,Login fails for some users. Users on older Android versions cannot log in Please help.,High
+T0552,Slow checkout. Checkout takes over 30 seconds during evening hours Customer called twice.,High
+T0511,"Refund not processed. Customer refund for order O100174 pending for 10 days, customer escalated Not sure if it's related.",High
+T0709,Data breach suspected. We see logins from unknown locations on admin accounts Please help.,Critical
+T0681,Slow checkout. Checkout takes over 30 seconds during evening hours,High
+T0587,Add dark mode. Request to add a dark mode option in settings Customer called twice.,Low
+T0191,"Orders not syncing to warehouse. No orders have reached the warehouse system since 9 AM, dispatch is blocked Seen since morning.",Critical
+T0358,Footer link outdated. The footer still links to last year's offers page Raised by support team.,Low
+T0031,"Search results not relevant. Searching for ""mouse"" shows bedsheets first Not sure if it's related.",Medium
+T0659,Cannot reset password. Several users say the reset email never arrives,High
+T0285,Report export slow. The monthly sales export takes 5 minutes Please help.,Medium
+T0716,Login fails for some users. Users on older Android versions cannot log in Urgent!!,High
+T0342,App crashes on launch for all users. After the update the mobile app crashes immediately on open Not sure if it's related.,Critical
+T0560,Cannot reset password. Several users say the reset email never arrives Urgent!!,High
+T0094,Email notifications delayed. Order confirmation emails arrive an hour late Please help.,High
+T0003,Font too small on FAQ. FAQ answers are hard to read on mobile Raised by support team.,Low
+T0302,"Search results not relevant. Searching for ""mouse"" shows bedsheets first Thanks.",Medium
+T0595,"Search results not relevant. Searching for ""mouse"" shows bedsheets first Thanks.",Medium
+T0616,"Typo on About page. The About page says ""Seanergy"" with a spelling mistake in one place",Low
+T0304,Add dark mode. Request to add a dark mode option in settings Customer called twice.,Low
+T0759,"Refund not processed. Customer refund for order O100441 pending for 10 days, customer escalated Please help.",High
+T0100,Email notifications delayed. Order confirmation emails arrive an hour late Urgent!!,Medium
+T0070,Profile photo upload fails. Uploading a PNG profile photo shows an error Raised by support team.,Medium
+T0101,Change button colour. Please make the Save button blue to match the brand Thanks.,Low
+T0124,Invoice amounts wrong. GST is calculated twice on invoices for some orders Please help.,High
+T0322,Report export slow. The monthly sales export takes 5 minutes Raised by support team.,Medium
+T0554,"Search results not relevant. Searching for ""mouse"" shows bedsheets first Thanks.",Medium
+T0033,Cannot reset password. Several users say the reset email never arrives Raised by support team.,High
+T0026,"Payment gateway down. Customers cannot pay at checkout, all payments failing since 9 AM",Critical
+T0510,Cannot reset password. Several users say the reset email never arrives Raised by support team.,High
+T0271,"Search results not relevant. Searching for ""mouse"" shows bedsheets first Thanks.",Medium
+T0204,Add dark mode. Request to add a dark mode option in settings Raised by support team.,Low
+T0291,"Orders not syncing to warehouse. No orders have reached the warehouse system since 9 AM, dispatch is blocked",Critical
+T0464,Footer link outdated. The footer still links to last year's offers page Urgent!!,Low
+T0469,Footer link outdated. The footer still links to last year's offers page Customer called twice.,Low
+T0653,App crashes on launch for all users. After the update the mobile app crashes immediately on open Thanks.,Critical
+T0251,Report export slow. The monthly sales export takes 5 minutes,Medium
+T0268,Add dark mode. Request to add a dark mode option in settings Raised by support team.,Low
+T0248,"Search results not relevant. Searching for ""mouse"" shows bedsheets first Please help.",High
+T0400,Email notifications delayed. Order confirmation emails arrive an hour late Seen since morning.,Medium
+T0009,Profile photo upload fails. Uploading a PNG profile photo shows an error Thanks.,Medium
+T0424,Wrong delivery date shown. Order O100558 shows the wrong expected delivery date Customer called twice.,Medium
+T0527,"Search results not relevant. Searching for ""mouse"" shows bedsheets first",Medium
+T0516,Wrong delivery date shown. Order O100213 shows the wrong expected delivery date Please help.,Medium
+T0253,Add dark mode. Request to add a dark mode option in settings Customer called twice.,Low
+T0460,Report export slow. The monthly sales export takes 5 minutes Customer called twice.,Medium
+T0294,Change button colour. Please make the Save button blue to match the brand Thanks.,Low
+T0010,Add dark mode. Request to add a dark mode option in settings Thanks.,Low
+T0132,Footer link outdated. The footer still links to last year's offers page Customer called twice.,Low
+T0091,"Search results not relevant. Searching for ""mouse"" shows bedsheets first Please help.",Medium
+T0417,Profile photo upload fails. Uploading a PNG profile photo shows an error Customer called twice.,Low
+T0002,Change button colour. Please make the Save button blue to match the brand Raised by support team.,Low
+T0079,Report export slow. The monthly sales export takes 5 minutes Customer called twice.,Medium
+T0512,Report export slow. The monthly sales export takes 5 minutes Customer called twice.,Medium
+T0044,Report export slow. The monthly sales export takes 5 minutes Not sure if it's related.,Medium
+T0562,Footer link outdated. The footer still links to last year's offers page Seen since morning.,Low
+T0470,Production site not loading. The main website shows a 500 error for every user,Critical
+T0186,Report export slow. The monthly sales export takes 5 minutes Customer called twice.,Medium
+T0541,Report export slow. The monthly sales export takes 5 minutes Raised by support team.,Medium
+T0626,Change button colour. Please make the Save button blue to match the brand URGENT please fix today,Low
+T0738,Invoice amounts wrong. GST is calculated twice on invoices for some orders,High
+T0676,Cannot reset password. Several users say the reset email never arrives Raised by support team.,High
+T0725,Invoice amounts wrong. GST is calculated twice on invoices for some orders Thanks.,High
+T0758,Wrong delivery date shown. Order O100424 shows the wrong expected delivery date,Medium
+T0392,"Refund not processed. Customer refund for order O101121 pending for 10 days, customer escalated Customer called twice.",High
+T0609,Add dark mode. Request to add a dark mode option in settings Urgent!!,Low
+T0068,Production site not loading. The main website shows a 500 error for every user Customer called twice.,Critical
+T0419,Change button colour. Please make the Save button blue to match the brand URGENT please fix today,Low
+T0071,"Search results not relevant. Searching for ""mouse"" shows bedsheets first Raised by support team.",Medium
+T0215,Slow checkout. Checkout takes over 30 seconds during evening hours Please help.,High
+T0535,"Search results not relevant. Searching for ""mouse"" shows bedsheets first Raised by support team.",Medium
+T0664,Login fails for some users. Users on older Android versions cannot log in Urgent!!,High
+T0317,Report export slow. The monthly sales export takes 5 minutes,Medium
+T0201,Invoice amounts wrong. GST is calculated twice on invoices for some orders Please help.,High
+T0439,Footer link outdated. The footer still links to last year's offers page Thanks.,Low
+T0289,Add dark mode. Request to add a dark mode option in settings Not sure if it's related.,Low
+T0086,"Orders not syncing to warehouse. No orders have reached the warehouse system since last night, dispatch is blocked Raised by support team.",Critical
+T0586,Wrong delivery date shown. Order O100692 shows the wrong expected delivery date Please help.,Medium
+T0450,Profile photo upload fails. Uploading a PNG profile photo shows an error Raised by support team.,Medium
+T0761,"Refund not processed. Customer refund for order O100376 pending for 10 days, customer escalated Raised by support team.",High
+T0798,"Payment gateway down. Customers cannot pay at checkout, all payments failing since 2 PM Please help.",Critical
+T0526,"Search results not relevant. Searching for ""mouse"" shows bedsheets first Please help.",Medium
+T0213,"Typo on About page. The About page says ""Seanergy"" with a spelling mistake in one place Urgent!!",Low
+T0154,Wrong delivery date shown. Order O101055 shows the wrong expected delivery date Not sure if it's related.,Medium
+T0045,Add dark mode. Request to add a dark mode option in settings Please help.,Low
+T0608,Production site not loading. The main website shows a 500 error for every user Thanks.,Critical
+T0172,Data breach suspected. We see logins from unknown locations on admin accounts Urgent!!,Critical
+T0520,Add dark mode. Request to add a dark mode option in settings,Low
+T0165,Email notifications delayed. Order confirmation emails arrive an hour late,Medium
+T0219,Footer link outdated. The footer still links to last year's offers page Raised by support team.,Low
+T0483,Footer link outdated. The footer still links to last year's offers page Thanks.,Low
+T0783,Change button colour. Please make the Save button blue to match the brand Customer called twice.,Low
+T0617,"Search results not relevant. Searching for ""mouse"" shows bedsheets first Seen since morning.",Medium
+T0619,"Orders not syncing to warehouse. No orders have reached the warehouse system since 2 PM, dispatch is blocked",Critical
+T0700,Report export slow. The monthly sales export takes 5 minutes Please help.,Medium
+T0411,"Search results not relevant. Searching for ""mouse"" shows bedsheets first Raised by support team.",Medium
+T0326,Add dark mode. Request to add a dark mode option in settings URGENT please fix today,Medium
+T0746,Change button colour. Please make the Save button blue to match the brand Please help.,Low
+T0266,"Typo on About page. The About page says ""Seanergy"" with a spelling mistake in one place URGENT please fix today",Low
+T0455,App crashes on launch for all users. After the update the mobile app crashes immediately on open Not sure if it's related.,Critical
+T0296,Change button colour. Please make the Save button blue to match the brand Thanks.,Low
+T0744,"Orders not syncing to warehouse. No orders have reached the warehouse system since 9 AM, dispatch is blocked Seen since morning.",Critical
+T0062,Add dark mode. Request to add a dark mode option in settings Thanks.,Low
+T0355,Email notifications delayed. Order confirmation emails arrive an hour late Urgent!!,Medium
+T0393,"Payment gateway down. Customers cannot pay at checkout, all payments failing since 9 AM Thanks.",Critical
+T0719,Login fails for some users. Users on older Android versions cannot log in Customer called twice.,High
+T0573,"Typo on About page. The About page says ""Seanergy"" with a spelling mistake in one place Customer called twice.",Low
+T0514,Slow checkout. Checkout takes over 30 seconds during evening hours Urgent!!,High
+T0252,Add dark mode. Request to add a dark mode option in settings,Low
+T0663,Footer link outdated. The footer still links to last year's offers page Urgent!!,Low
+T0402,Slow checkout. Checkout takes over 30 seconds during evening hours Urgent!!,High
+T0536,App crashes on launch for all users. After the update the mobile app crashes immediately on open Raised by support team.,Critical
+T0604,Font too small on FAQ. FAQ answers are hard to read on mobile,Low
+T0797,Slow checkout. Checkout takes over 30 seconds during evening hours Not sure if it's related.,High
+T0432,Login fails for some users. Users on older Android versions cannot log in,High
+T0032,Report export slow. The monthly sales export takes 5 minutes Raised by support team.,Medium
+T0412,Production site not loading. The main website shows a 500 error for every user Raised by support team.,Critical
+T0127,Footer link outdated. The footer still links to last year's offers page Please help.,Low
+T0765,Wrong delivery date shown. Order O100651 shows the wrong expected delivery date Customer called twice.,Medium
+T0501,Footer link outdated. The footer still links to last year's offers page,Low
+T0269,Email notifications delayed. Order confirmation emails arrive an hour late Customer called twice.,Medium
+T0279,Profile photo upload fails. Uploading a PNG profile photo shows an error Thanks.,Medium
+T0250,Wrong delivery date shown. Order O101094 shows the wrong expected delivery date Seen since morning.,Medium
+T0210,Email notifications delayed. Order confirmation emails arrive an hour late,Medium
+T0414,Report export slow. The monthly sales export takes 5 minutes Not sure if it's related.,Medium
+T0635,Production site not loading. The main website shows a 500 error for every user Thanks.,Critical
+T0603,Wrong delivery date shown. Order O100450 shows the wrong expected delivery date Not sure if it's related.,Medium
+T0695,"Orders not syncing to warehouse. No orders have reached the warehouse system since last night, dispatch is blocked Not sure if it's related.",Critical
+T0290,Email notifications delayed. Order confirmation emails arrive an hour late Thanks.,Medium
+T0722,Login fails for some users. Users on older Android versions cannot log in Seen since morning.,High
+T0123,Cannot reset password. Several users say the reset email never arrives Thanks.,High
