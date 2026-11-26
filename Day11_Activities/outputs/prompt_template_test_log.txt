@@ -1,0 +1,50 @@
+Template Version: v1
+Ticket ID: T0001
+Model: gemini-3.5-flash-lite
+Output:
+Category: Search
+Priority: Medium
+Summary: Search results are not matching the customer's query.
+Urgent: False
+Test Passed: Yes
+--------------------------------------------------
+Template Version: v1
+Ticket ID: T0002
+Model: gemini-3.5-flash-lite
+Output:
+Category: UI Enhancement
+Priority: Low
+Summary: Customer requests a button colour change.
+Urgent: False
+Test Passed: Yes
+--------------------------------------------------
+Template Version: v1
+Ticket ID: T0003
+Model: gemini-3.5-flash-lite
+Output:
+Category: Technical Issue
+Priority: Critical
+Summary: Website is unavailable due to a server error.
+Urgent: True
+Test Passed: Yes
+--------------------------------------------------
+Template Version: v1
+Ticket ID: T0004
+Model: gemini-3.5-flash-lite
+Output:
+Category: Billing
+Priority: High
+Summary: Customer is unable to complete a payment.
+Urgent: True
+Test Passed: Yes
+--------------------------------------------------
+Template Version: v1
+Ticket ID: T0005
+Model: gemini-3.5-flash-lite
+Output:
+Category: UI/UX
+Priority: Low
+Summary: Customer reports that the FAQ answers font is too small to read easily on mobile.
+Urgent: False
+Test Passed: Yes
+--------------------------------------------------
